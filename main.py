@@ -47,7 +47,7 @@ if __name__ == "__main__":
     try:
         from deep_translator import GoogleTranslator
     except ImportError:
-        print("❌ Missing dependency. Run:\n  pip3 install deep-translator pynput Pillow manga-ocr")
+        print("❌ Missing dependency. Run:\n  pip3 install -r requirements.txt")
         exit(1)
 
     listener = HotkeyListener(on_trigger=run_translation)
